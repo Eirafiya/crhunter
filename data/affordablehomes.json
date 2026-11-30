@@ -14,36 +14,6 @@
     "apply_url": "https://affordablehomes.ie/rent/kill/",
     "raw_status": "Applications Open"
   },
-  "affordablehomes::semple-woods": {
-    "id": "affordablehomes::semple-woods",
-    "provider": "Affordable Homes IE",
-    "name": "Semple Woods",
-    "location": "Donabate, Co. Dublin",
-    "county": "Dublin",
-    "status": "open",
-    "bedrooms": [],
-    "price_from": "Prices starting from \u20ac1,327",
-    "units_available": null,
-    "applications_open": null,
-    "applications_close": null,
-    "apply_url": "https://affordablehomes.ie/rent/semplewoods2/",
-    "raw_status": "Applications Open"
-  },
-  "affordablehomes::foxwood-barn": {
-    "id": "affordablehomes::foxwood-barn",
-    "provider": "Affordable Homes IE",
-    "name": "Foxwood Barn",
-    "location": "Citywest, Co. Dublin 24, Co. Dublin",
-    "county": "Dublin",
-    "status": "open",
-    "bedrooms": [],
-    "price_from": "Prices starting from \u20ac1,395",
-    "units_available": null,
-    "applications_open": null,
-    "applications_close": null,
-    "apply_url": "https://affordablehomes.ie/rent/foxwoodbarn3/",
-    "raw_status": "Applications Open"
-  },
   "affordablehomes::oscar-traynor-woods-coolock-lane-coolock-dublin-17": {
     "id": "affordablehomes::oscar-traynor-woods-coolock-lane-coolock-dublin-17",
     "provider": "Affordable Homes IE",
@@ -65,13 +35,13 @@
     "name": "35 / 36 Park Street",
     "location": "Monaghan, Co. Monaghan",
     "county": "Unknown",
-    "status": "coming_soon",
+    "status": "open",
     "bedrooms": [],
     "price_from": "Prices starting from \u20ac673",
     "units_available": null,
     "applications_open": null,
     "applications_close": null,
     "apply_url": "https://affordablehomes.ie/rent/parkstreet/",
-    "raw_status": "Coming Soon"
+    "raw_status": "Applications Open"
   }
 }
