@@ -1,17 +1,17 @@
 {
-  "affordablehomes::kilmartin-grove-hollystown-co-dublin": {
-    "id": "affordablehomes::kilmartin-grove-hollystown-co-dublin",
+  "affordablehomes::kilcarbery-grange-clondalkin-dublin-22": {
+    "id": "affordablehomes::kilcarbery-grange-clondalkin-dublin-22",
     "provider": "Affordable Homes IE",
-    "name": "Kilmartin Grove, Hollystown, Co. Dublin",
-    "location": "Hollystown, Co. Dublin",
+    "name": "Kilcarbery Grange, Clondalkin, Dublin 22",
+    "location": "Clondalkin, Co. Dublin",
     "county": "Dublin",
     "status": "open",
     "bedrooms": [],
-    "price_from": "Prices starting from \u20ac1,268",
+    "price_from": "Prices starting from \u20ac1,285",
     "units_available": null,
     "applications_open": null,
     "applications_close": null,
-    "apply_url": "https://affordablehomes.ie/rent/kill/",
+    "apply_url": "https://affordablehomes.ie/rent/kilcarberygrange5/",
     "raw_status": "Applications Open"
   },
   "affordablehomes::oscar-traynor-woods-coolock-lane-coolock-dublin-17": {
