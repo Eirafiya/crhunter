@@ -13,35 +13,5 @@
     "applications_close": null,
     "apply_url": "https://affordablehomes.ie/rent/waterfallheights/",
     "raw_status": "Applications Open"
-  },
-  "affordablehomes::parklands-parade": {
-    "id": "affordablehomes::parklands-parade",
-    "provider": "Affordable Homes IE",
-    "name": "Parklands Parade",
-    "location": "Citywest, Co. Dublin",
-    "county": "Dublin",
-    "status": "open",
-    "bedrooms": [],
-    "price_from": "Prices starting from \u20ac1,347",
-    "units_available": null,
-    "applications_open": null,
-    "applications_close": null,
-    "apply_url": "https://affordablehomes.ie/rent/parklandsparade3/",
-    "raw_status": "Applications Open"
-  },
-  "affordablehomes::swiftbanks": {
-    "id": "affordablehomes::swiftbanks",
-    "provider": "Affordable Homes IE",
-    "name": "Swiftbanks",
-    "location": "Mill Road, Saggart, Co. Dublin",
-    "county": "Dublin",
-    "status": "open",
-    "bedrooms": [],
-    "price_from": "Prices starting from \u20ac1,375",
-    "units_available": null,
-    "applications_open": null,
-    "applications_close": null,
-    "apply_url": "https://affordablehomes.ie/rent/swiftbanks2/",
-    "raw_status": "Applications Open"
   }
 }
