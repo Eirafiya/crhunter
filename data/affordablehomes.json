@@ -1,4 +1,19 @@
 {
+  "affordablehomes::semple-woods-donabate-co-dublin": {
+    "id": "affordablehomes::semple-woods-donabate-co-dublin",
+    "provider": "Affordable Homes IE",
+    "name": "Semple Woods, Donabate, Co. Dublin",
+    "location": "Donabate, Co. Dublin",
+    "county": "Dublin",
+    "status": "open",
+    "bedrooms": [],
+    "price_from": "Prices starting from \u20ac1,612",
+    "units_available": null,
+    "applications_open": null,
+    "applications_close": null,
+    "apply_url": "https://affordablehomes.ie/rent/semp/",
+    "raw_status": "Applications Open"
+  },
   "affordablehomes::ballynakelly-newcastle-co-dublin": {
     "id": "affordablehomes::ballynakelly-newcastle-co-dublin",
     "provider": "Affordable Homes IE",
